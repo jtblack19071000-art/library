@@ -90,7 +90,7 @@
     "react": "19.2.0",
     "react-native": "0.83.1",
     "react-native-gesture-handler": "^2.29.1",
-    "release-it": "^19.0.6",
+    "release-it": "^21.0.0",
     "test-renderer": "0.13.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.47.0"
